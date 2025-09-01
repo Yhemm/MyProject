@@ -1,0 +1,71 @@
+/* This is the for the full body using gradient for the background, it gave the opportunity 
+to use to different colors */
+body{
+    background: linear-gradient(to right,#ff0000 0%, #eb67eb 100%);
+}
+
+/* This is for the full header of the page */
+.header{
+    color: black;
+    background-color: #ffc9ff;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px;
+}
+
+/* This is for the nav, the unordered list used to list out the nav */
+ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+/* This is for the list of the nav */
+li{
+    padding: 10px;
+}
+
+/* This for the hover around the lists in the nav */
+li:hover{
+    cursor: grab;
+    background-color: rgb(181, 9, 9);;
+}
+
+/* This is the styling for the div of the background image and all other contents */
+.content{ 
+    background-image: url(/love\ image.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 75vh;  
+}
+
+/* This is the styling for the div that contains both the p and button tag */
+.PB{
+    font-size: 25px;
+    color: black;
+    text-align: center;
+    padding-top: 10%;
+}
+
+/* This is the styling for the anchor tag */
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+}
+
+/* This is the styling for the button */
+button{
+    background-color: rgb(181, 9, 9);
+    padding: 20px 50px 20px 50px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* This is for the tiktok image */
+img{
+    height: 20px; 
+    width: 20px; 
+    padding-right: 5px; 
+} 
